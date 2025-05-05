@@ -19,6 +19,7 @@ DocLockBox does not communicate with external systems.
 If you have any questions or concerns about this privacy policy, please contact us:
 
 **Email:** doclockbox.app@gmail.com
+
 **Developer / Company:** DocLockBox
 
 ---
